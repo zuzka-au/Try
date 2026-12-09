@@ -2,4 +2,4 @@
 
 Gimme a sec
 
-Now im ready
+Now im ready for conflict
